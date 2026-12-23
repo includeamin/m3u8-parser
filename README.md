@@ -8,8 +8,8 @@ A Rust crate for parsing and creating M3U8 files for HTTP Live Streaming (HLS), 
 by [RFC 8216](https://tools.ietf.org/html/rfc8216) and the protocol versions up to 12 defined
 by draft-pantos-hls-rfc8216bis.
 
-> [!IMPORTANT]
-> This project is currently under active development. Please note that features and APIs are subject to change. My goal is to ensure full compatibility with [RFC 8216](https://tools.ietf.org/html/rfc8216).
+> [!NOTE]
+> **Status:** pre-1.0. The public API may change between minor versions; breaking changes are marked in the [CHANGELOG](CHANGELOG.md). The crate covers [RFC 8216](https://tools.ietf.org/html/rfc8216) and the HLS versions up to 12 from draft-pantos-hls-rfc8216bis; validation does not yet enforce every cross-tag constraint.
 
 ## Features
 
